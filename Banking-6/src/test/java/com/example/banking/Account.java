@@ -17,7 +17,7 @@ public class Account {
 		
 	}
 	{
-		String name ="saammm";
+		String name ="saammmm";
 	}
 }
 
